@@ -1,0 +1,8 @@
+Q1. What is Java?
+Answer: Java is a abject-oriented programming language.
+
+Q2. What is JVM?
+Answer: JVM stands for Java Virtual Machine.
+
+Q3. What is inheritance?
+Answer: Inheritance is a feature where one class acquires properties of another class.
